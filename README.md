@@ -163,3 +163,7 @@ OK
 ## Autor
 
 Matheus Araujo Nascimento
+
+## License
+
+This project was developed for educational purposes.
